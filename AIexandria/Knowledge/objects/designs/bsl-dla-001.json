@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0.0",
+  "object_id": "bsl:design:bsl-dla-001",
+  "object_type": "design",
+  "title": "BSL Distributed Laboratory Architecture",
+  "summary": "Top-level two-site engineering initiative; physical decisions remain proposed.",
+  "lifecycle": {
+    "state": "working",
+    "maturity": "developed",
+    "authority": "agent-maintained",
+    "status_note": "Engineering task authorized; architecture adoption and deployment require human approval."
+  },
+  "timestamps": {
+    "created_at": "2026-12-12",
+    "updated_at": "2026-12-12"
+  },
+  "relationships": [
+    {
+      "relation": "governed_by",
+      "target": "Governance/Doctrine/0002-Human-Centered-Knowledge-Workflow.md"
+    },
+    {
+      "relation": "governed_by",
+      "target": "Governance/Policies/AI-Discourse-Retention-and-Repository-Boundaries.md"
+    }
+  ],
+  "provenance": [
+    {
+      "source_type": "conversation",
+      "recorded_at": "2026-12-12",
+      "actor": "Patrick",
+      "contribution": "Authorized non-invasive distributed laboratory engineering and repository-native preservation."
+    },
+    {
+      "source_type": "file",
+      "recorded_at": "2026-12-12",
+      "contribution": "User-supplied revision 0.1; minimized derivative omits protected site/security details. Original retained outside Git."
+    }
+  ],
+  "human_views": [
+    {
+      "view_type": "dossier",
+      "path": "AIexandria/Dossiers/BSL-DLA-001.md",
+      "role": "primary"
+    }
+  ],
+  "payload": {
+    "work_packages": [
+      {
+        "id": "WP-01",
+        "title": "Architecture baseline",
+        "dependencies": [],
+        "status": "In progress \u2014 baseline reconciled; review pending",
+        "initiated_activity": "Dossier, logical topology, six proposed ADRs and conflict register prepared",
+        "acceptance": "Patrick reviews site roles, conflicts, decision status and diagram; source lineage retained; no silent supersession",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/15"
+      },
+      {
+        "id": "WP-02",
+        "title": "Asset inventory",
+        "dependencies": [
+          "WP-01"
+        ],
+        "status": "In progress \u2014 passive host discovery partial",
+        "initiated_activity": "Local host observed; user-reported inventory separated; remaining hardware unknown",
+        "acceptance": "Every in-scope asset has model, verified location, interface, firmware/OS, power supply, dependency, storage/backup role and evidence date; sensitive identifiers stay local",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/16"
+      },
+      {
+        "id": "WP-03",
+        "title": "Networking",
+        "dependencies": [
+          "WP-01",
+          "WP-02"
+        ],
+        "status": "Design started \u2014 deployment gated",
+        "initiated_activity": "Overlay alternatives, least-privilege test matrix and NAT questions drafted",
+        "acceptance": "Approved access matrix; authorized SSH/GUI succeeds; unauthorized access denied; overlap resolved; direct/relay throughput and WAN failure/recovery recorded against approved thresholds",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/17"
+      },
+      {
+        "id": "WP-04",
+        "title": "Mac Studio modes",
+        "dependencies": [
+          "WP-02",
+          "WP-03"
+        ],
+        "status": "Design started \u2014 target inaccessible",
+        "initiated_activity": "Music, interactive and autonomous modes; recovery state matrix drafted",
+        "acceptance": "Local owner validates mode transitions, workload suspension and resource limits; supported OS and creative tooling checked; sleep, reboot, cold start and UPS restoration recovery proven without weakening controls",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/18"
+      },
+      {
+        "id": "WP-05",
+        "title": "NAS",
+        "dependencies": [
+          "WP-01",
+          "WP-02"
+        ],
+        "status": "Trade study started \u2014 capacity and objectives unknown",
+        "initiated_activity": "Single/dual NAS comparison and domain authority matrix drafted",
+        "acceptance": "Approved usable capacity, growth, retention, RPO/RTO and authority per domain; versioned backup and isolated restore verified; no active creative-session bidirectional sync",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/19"
+      },
+      {
+        "id": "WP-06",
+        "title": "Power measurements",
+        "dependencies": [
+          "WP-02"
+        ],
+        "status": "Blocked for secondary-site readings; protocol ready",
+        "initiated_activity": "Meter and load worksheet with uncertainty rules prepared",
+        "acceptance": "Meter model/range/accuracy and timestamp recorded; idle >=15 min and typical >=30 min sampled where safe; average/peak W and Wh recorded by device and combined domain; missing startup peaks flagged",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/20"
+      },
+      {
+        "id": "WP-07",
+        "title": "Power resilience",
+        "dependencies": [
+          "WP-05",
+          "WP-06",
+          "WP-09"
+        ],
+        "status": "Design started \u2014 selection gated",
+        "initiated_activity": "Separate power domains, runtime model and restoration tests drafted",
+        "acceptance": "Approved runtime targets; manufacturer curve at measured load, watt/VA/surge and shutdown compatibility verified; supervised transfer, shutdown and both restoration sequences pass",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/21"
+      },
+      {
+        "id": "WP-08",
+        "title": "Monitoring",
+        "dependencies": [
+          "WP-02",
+          "WP-03"
+        ],
+        "status": "Design started \u2014 alert delivery gated",
+        "initiated_activity": "Signal catalogue, external observer and fault classification proposed",
+        "acceptance": "Approved destinations; power/WAN/temperature/disk/backup/service alerts and stale telemetry detected; site isolation distinguished from service fault; delivery and acknowledgement exercised",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/22"
+      },
+      {
+        "id": "WP-09",
+        "title": "Product trade study",
+        "dependencies": [
+          "WP-01",
+          "WP-02"
+        ],
+        "status": "Preliminary study complete; shortlist pending measurements",
+        "initiated_activity": "Primary technical sources and elimination criteria captured",
+        "acceptance": "Exact model/firmware compatibility, capacity/runtime evidence, dated cost including licenses/batteries/storage and approved budget compared; no unsupported product winner",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/23"
+      },
+      {
+        "id": "WP-10",
+        "title": "Integration",
+        "dependencies": [
+          "WP-03",
+          "WP-04",
+          "WP-05",
+          "WP-07",
+          "WP-08",
+          "WP-09"
+        ],
+        "status": "Test design initiated; execution deferred",
+        "initiated_activity": "Failure matrix and stop/rollback rules prepared",
+        "acceptance": "Every approved scenario has expected/observed results, duration, pass/fail and evidence; restore meets approved objectives; security coverage preserved; Patrick accepts residual risk",
+        "issue": "https://github.com/Battlespace-Labs/founders-charter/issues/24"
+      }
+    ],
+    "decisions": [
+      {
+        "id": "DLA-ADR-01",
+        "status": "proposed"
+      },
+      {
+        "id": "DLA-ADR-02",
+        "status": "proposed"
+      },
+      {
+        "id": "DLA-ADR-03",
+        "status": "proposed"
+      },
+      {
+        "id": "DLA-ADR-04",
+        "status": "proposed"
+      },
+      {
+        "id": "DLA-ADR-05",
+        "status": "proposed"
+      },
+      {
+        "id": "DLA-ADR-06",
+        "status": "proposed"
+      }
+    ],
+    "deployment_authorized": false,
+    "initiative_issue": "https://github.com/Battlespace-Labs/founders-charter/issues/14"
+  }
+}

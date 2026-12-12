@@ -1,6 +1,6 @@
 {
   "inventory_id": "bsl:artifact-inventory:founders-charter",
-  "as_of": "2026-08-17",
+  "as_of": "2026-12-12",
   "repository": "Battlespace-Labs/founders-charter",
   "scope": "Authoritative and current artifacts in the founders-charter repository plus known unresolved knowledge-workflow artifacts from prior collaboration.",
   "classification_values": [
@@ -202,6 +202,30 @@
       "location": null,
       "classification": "source_material",
       "note": "Preserve as provenance and migrate subjects on touch; do not claim wholesale conversion."
+    },
+    {
+      "artifact_id": "bsl:dossier:bsl-dla-001",
+      "title": "Distributed Laboratory Architecture",
+      "kind": "dossier",
+      "location": "AIexandria/Dossiers/BSL-DLA-001.md",
+      "classification": "current",
+      "note": "Working engineering material; no architectural adoption."
+    },
+    {
+      "artifact_id": "bsl:design:bsl-dla-001",
+      "title": "Distributed Laboratory knowledge object",
+      "kind": "knowledge-object",
+      "location": "AIexandria/Knowledge/objects/designs/bsl-dla-001.json",
+      "classification": "current",
+      "note": "Working engineering material; no architectural adoption."
+    },
+    {
+      "artifact_id": "bsl:artifact-family:bsl-dla-001-engineering",
+      "title": "Distributed Laboratory engineering package",
+      "kind": "artifact-family",
+      "location": "Engineering/BSL-DLA-001/README.md",
+      "classification": "current",
+      "note": "Working engineering material; no architectural adoption."
     }
   ]
 }
