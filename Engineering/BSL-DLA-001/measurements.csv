@@ -1,0 +1,1 @@
+record_id,observed_at_with_timezone,collected_at_with_timezone,observer,device_role,model,site_alias,state,evidence_class,method,meter_model,meter_accuracy,duration_minutes,average_w,peak_w,energy_wh,uncertainty,evidence_reference,notes

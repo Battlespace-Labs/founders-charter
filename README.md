@@ -25,3 +25,7 @@ Foundational canons, philosophy, and governance of Battlespace Labs.
 ### Formation
 
 - [Certificate of Formation](Governance/Formation/CertificateOfFormation.pdf) - New Jersey formation filing for Battlespace Labs LLC, effective June 20, 2026.
+
+## Engineering initiatives
+
+- [BSL-DLA-001 — Distributed Laboratory Architecture](AIexandria/Dossiers/BSL-DLA-001.md) — Active engineering work; proposed decisions, work packages and measurement campaign.
