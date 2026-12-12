@@ -2,6 +2,8 @@
 
 Status: design and documentation initiated; deployment and physical acceptance not completed.
 
+Review: [draft PR #25](https://github.com/Battlespace-Labs/founders-charter/pull/25), branch `agent/bsl-dla-001`; initial engineering commit `dac3afa`.
+
 ## Completed
 
 - Refreshed governance repository at base `d3d3092`; inspected AGENTS, doctrine, foundations, artifact inventory, local ideation ADRs, open issues and PRs.
